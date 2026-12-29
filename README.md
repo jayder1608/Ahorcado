@@ -1,5 +1,42 @@
-# Vue 3 + Vite
+# Ahorcado
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Juego del ahorcado hecho con **Vue 3**, **Vite**, **Vue Router** y **Quasar**.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+![Pantalla de inicio](docs/inicio.png)
+
+![Partida en curso](docs/juego.png)
+
+## Funciones
+
+- Seis categorías: animales, frutas, países, deportes, películas y ciencia
+- Tres niveles de dificultad, con distinto número de intentos y tiempo límite:
+
+  | Nivel | Intentos | Tiempo |
+  | --- | --- | --- |
+  | Fácil | 8 | 10 min |
+  | Medio | 6 | 4 min |
+  | Difícil | 5 | 2 min |
+
+- En el nivel difícil no se marcan las letras ya usadas
+- Tabla de récords por nivel, ordenada por tiempo y guardada en el navegador (`localStorage`)
+
+## Cómo ejecutarlo
+
+Necesitas [Node.js](https://nodejs.org/) instalado.
+
+```bash
+npm install
+npm run dev
+```
+
+Para generar la versión de producción:
+
+```bash
+npm run build
+```
+
+## Qué practiqué
+
+- Componentes reutilizables y `<script setup>`
+- Navegación entre vistas y paso de datos por la URL con Vue Router
+- Estado reactivo, propiedades computadas y temporizadores
